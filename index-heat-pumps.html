@@ -29,6 +29,8 @@
     a:active { color: #7c3aed; }
     .read-more { display: none; }
     .show-more .read-more { display: inline; }
+    .show-more div.read-more { display: block; }
+    .show-more li.read-more { display: list-item; }
   </style>
 </head>
 
@@ -58,30 +60,79 @@
     <!-- Article column herehere-->
     <article class="lg:col-span-2 space-y-6">
 
-      <h2 class="text-2xl font-serif font-semibold text-stone-800 border-b border-stone-300 pb-2">Cold Climate Heat Pump System Renovations</h2>
+      <h2 class="text-2xl font-serif font-semibold text-stone-800 border-b border-stone-300 pb-2">Cold Climate Heat Pump System Design</h2>
       <p class="text-sm text-stone-400 italic"></p>
       <p class="article-context text-sm leading-relaxed text-stone-700">Residential heat pump system design occurs in two fundamentally different contexts: new construction and renovation. New construction is code-driven to be low heating load and can incorporate a central heat pump system e.g., a central air system ducted to each space, within the building design. Renovation is the heat pump design challenge - it  means designing around a house that already exists: wall construction and siding constrain outdoor unit placement, existing electrical service may need upgrading, and, most consequentially, an existing heating system — often hydronic — is already in place. Replacing a hydronic system with a ducted system is typically cost-prohibitive; usually a heat pump system is added as a supplement, and the design choices narrow accordingly. The renovation context is where most electrification work actually happens: renovating an existing home toward full electrification and, ultimately, renewable energy — not the comparatively easier task of designing a new all-electric house from scratch. <span class="read-more">Cold climate, air-to-air source heat pump systems are a relatively recent choice for central residential heating in northerly climates (ASHRAE Zone 5+). Their PROs: an electric technology which performs on average 300% better than electric resistance heat, provides air-conditioning, and is available in many equipment configurations. They're among the best choice for low-load residences — those with heating loads at or below 10 BTUh/SF — and, combined with solar PV, a crucial component of net-zero energy design. Their CONs: they're roughly twice the cost of equivalent-capacity fossil fuel systems, require more careful design, and, arguably, typically provide less comfort. In all cases heating load reductions such as weatherization measures (air-sealing, insulation) should be completed in advance of heat pump system design and implementation.</span></p>
       <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-context" data-key="0"><strong>…</strong> Read More</button>
 
-
-
-
-
       <h2 class="text-2xl font-serif font-semibold text-stone-800 border-b border-stone-300 pb-2">Residential Heat Pump System Design</h2>
 
+      <p class="text-sm leading-relaxed text-stone-700">Good heating design starts with an accurate number for how much heat the building loses on the coldest days it is designed for. Equipment, air or water distribution, and controls all follow from that number, so an error there carries through everything after it. Oversized equipment short-cycles, costs more, and controls humidity poorly. </p>
+
       <div>
-        <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">Schematic Design</h3>
-        <p class="text-sm leading-relaxed text-stone-700">The initial design step is to identify the Owner's primary goal for the system: heating or cooling? Next, identify the spaces to be conditioned and their characteristics; then, an initial grouping of space areas into zones which will be served by the indoor unit. Preliminary locations for the indoor and outdoor equipment are identified. A sketch of the area is needed to organize this information.</p>
+        <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">The Design Sequence</h3>
+        <div class="article-sequence text-sm leading-relaxed text-stone-700">
+          <ol class="list-decimal pl-5 space-y-1">
+            <li><strong>Schematic design.</strong> Identify the Owner's goals, the spaces to be conditioned, and an initial grouping of spaces into zones. Then collect the building's actual construction: drawings, assembly details, window specifications, and the airtightness target or blower door result.</li>
+            <li><strong>Load calculations.</strong> Calculate room-by-room heat losses and gains using ACCA Manual J.</li>
+            <li class="read-more"><strong>Equipment selection.</strong> Select equipment using ACCA Manual S. Current practice for cold-climate heat pumps is to size to the full heating load at the design temperature, within limits on cooling capacity.</li>
+            <li class="read-more"><strong>Distribution design.</strong> Size ducts with ACCA Manual D, place ductless heads room by room, or size hydronic emitters. Each room gets the share of heat its own losses require.</li>
+            <li class="read-more"><strong>Ventilation, controls, and commissioning.</strong> Integrate these, then verify that the installed system performs as designed.</li>
+          </ol>
+        </div>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-sequence" data-key="1"><strong>…</strong> Read More</button>
       </div>
 
       <div>
-        <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">Load Calculations</h3>
-        <p class="article-loads text-sm leading-relaxed text-stone-700">Heating and cooling loads are needed for equipment selection. The "load" refers to the statistically maximum heat loss (heating) and heat gain (cooling) rates that the building will experience, for which the HVAC equipment capacity must equal or exceed. The outside design conditions are not the statistical maximums. For heating, it's the outside air temperature that's lower than or equal to 97.1% of the hours in a statistical mean year. For cooling, it's the temperatures (coincident dry and wet bulb) that are greater than or equal to 1% of the hours in a statistical mean year. For example, the outside design heating temperature for Augusta, ME is 1 deg. F.; outside design temperatures for cooling are 84 and 69 deg. F. A good estimate accurately compiles
-          <span class="read-more"> the known data, such as space areas, construction details and ventilation rate with reasonable estimates of unknown data, such the air leakage rate. This data are inputs on a space-by-space basis into a software model which calculates the loads. A spreadsheet model can be sufficient for heating; however, cooling loads are iterative due to the varying intensity and direction of solar load.
-          The most accurate loads are when all construction and operating data are known. For example, new construction with specified and implemented construction elements, ventilation rate and whose measured air leakage rate has been incorporated into the model. The least accurate is the other extreme, without knowns other than space areas.
-          Practically speaking, the HVAC subcontractor's attitude towards the results is likely the most important factor. The HVAC system is tasked with conditioning the building over the equipment lifetime. Typically, from the subcontractor's point of view, the system's performance is secondary to the minimizing the risk of a system that fails to meet its conditioning goals. For a thorough discussion see <a href="https://www.nrel.gov/docs/fy11osti/51603.pdf" target="_blank">nrel.gov/docs/fy11osti/51603.pdf</a>.</span>
-        </p>
-        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-loads" data-key="1"><strong>…</strong> Read More</button>
+        <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">Load Calculations: Where the Heat Goes</h3>
+        <div class="article-loads text-sm leading-relaxed text-stone-700 space-y-3">
+          <p>At the outdoor design temperature, the outdoor temperature exceeded in 99% of the hours of a typical year, a building loses heat in three main ways. Internal gains from people, lights, and appliances are not counted, because the system has to work on a cold night when they are small.</p>
+          <div class="read-more space-y-3">
+            <p><strong>Transmission through the shell (U·A·ΔT).</strong> Heat conducts through every element of the envelope: walls, roof or ceiling, windows, doors, and floors over unheated space. Each element's loss is its U-factor times its area times the indoor-outdoor temperature difference. Below-grade walls and slabs are calculated differently, using perimeter, depth, and ground temperature instead of outdoor air temperature. The U-factor has to reflect the whole assembly, not just the cavity insulation. Studs, headers, and rim joists are thermal bridges, and a wall with R-21 cavity insulation typically performs closer to R-15.</p>
+            <p><strong>Infiltration.</strong> Outdoor air leaks in through gaps in the envelope, and that air has to be heated (about 1.08 × CFM × ΔT). Leakage is measured with a blower door as air changes per hour at 50 pascals (ACH50). For the load calculation it has to be converted to a natural leakage rate at design conditions. That conversion depends on climate, building height, and exposure, and it adds its own uncertainty.</p>
+            <p><strong>Mechanical ventilation.</strong> A tight house needs deliberate fresh air, and that air also has to be heated. A heat or energy recovery ventilator (HRV or ERV) recovers about 60% of the sensible heat from the exhaust stream, so only the unrecovered part counts as load. Exhaust-only ventilation recovers none.</p>
+            <p>If ducts run outside the conditioned envelope, their losses are added too. In a well-designed new or renovated house the ducts are inside, and this term is close to zero.</p>
+            <p>A spreadsheet model can be enough for heating. Cooling loads need software, because solar gain varies with orientation and time of day. For a thorough discussion of load calculation accuracy, see <a href="https://www.nrel.gov/docs/fy11osti/51603.pdf" target="_blank">nrel.gov/docs/fy11osti/51603.pdf</a>.</p>
+          </div>
+        </div>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-loads" data-key="2"><strong>…</strong> Read More</button>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">Sensitivity: Which Inputs Matter Most</h3>
+        <div class="article-sensitivity text-sm leading-relaxed text-stone-700 space-y-3">
+          <p>How much each loss matters depends on the building. In a well-insulated house, airtightness becomes a leading variable: going from 1 to 5 ACH50 adds about 25% to the design load in the example below, a bigger swing than the walls or windows can produce.</p>
+          <div class="read-more space-y-3">
+            <p>The example is a hypothetical 2,000 ft², two-story house built to a good modern envelope standard (R-30 effective walls, R-60 ceiling, U-0.25 windows), with a 70°F design temperature difference and ventilation at the ASHRAE 62.2 rate (about 90 CFM).</p>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs border-collapse">
+                <thead>
+                  <tr class="border-b border-stone-300 text-left">
+                    <th class="py-1 pr-2 font-semibold">Case</th>
+                    <th class="py-1 pr-2 font-semibold text-right">Transmission</th>
+                    <th class="py-1 pr-2 font-semibold text-right">Infiltration</th>
+                    <th class="py-1 pr-2 font-semibold text-right">Ventilation</th>
+                    <th class="py-1 font-semibold text-right">Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b border-stone-200"><td class="py-1 pr-2">1.0 ACH50, ERV</td><td class="py-1 pr-2 text-right">14,000 (83%)</td><td class="py-1 pr-2 text-right">1,200 (7%)</td><td class="py-1 pr-2 text-right">1,700 (10%)</td><td class="py-1 text-right">~17,000</td></tr>
+                  <tr class="border-b border-stone-200"><td class="py-1 pr-2">3.0 ACH50, ERV</td><td class="py-1 pr-2 text-right">14,000 (73%)</td><td class="py-1 pr-2 text-right">3,600 (19%)</td><td class="py-1 pr-2 text-right">1,700 (9%)</td><td class="py-1 text-right">~19,000</td></tr>
+                  <tr class="border-b border-stone-200"><td class="py-1 pr-2">5.0 ACH50, ERV</td><td class="py-1 pr-2 text-right">14,000 (65%)</td><td class="py-1 pr-2 text-right">5,900 (27%)</td><td class="py-1 pr-2 text-right">1,700 (8%)</td><td class="py-1 text-right">~21,500</td></tr>
+                  <tr class="border-b border-stone-200"><td class="py-1 pr-2">5.0 ACH50, exhaust only</td><td class="py-1 pr-2 text-right">14,000 (52%)</td><td class="py-1 pr-2 text-right">5,900 (22%)</td><td class="py-1 pr-2 text-right">6,800 (25%)</td><td class="py-1 text-right">~26,500</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs text-stone-500 italic">Btu/h at design conditions. Rounded; the figures illustrate the method, not a specific house.</p>
+            <ul class="list-disc pl-5 space-y-1">
+              <li><strong>Measure airtightness; don't assume it.</strong> In a good shell, the assumed ACH50 is often the largest uncertainty in the load. An unmeasured value should be verified with a blower door test before equipment is ordered.</li>
+              <li><strong>Heat recovery matters as much as tightness.</strong> In this example, dropping the ERV adds more load than going from 1 to 5 ACH50 does.</li>
+              <li><strong>Design temperature affects every term at once.</strong> Each degree of difference changes the total by about 1.4%. An overly conservative outdoor design temperature is one of the most common ways loads get inflated.</li>
+              <li><strong>In an older, poorly insulated house, the balance flips.</strong> Transmission dominates and infiltration is large in absolute terms. Insulation and air sealing both pay off, and the equipment has to cover a much bigger number.</li>
+            </ul>
+          </div>
+        </div>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-sensitivity" data-key="3"><strong>…</strong> Read More</button>
       </div>
 
       <div>
@@ -91,7 +142,7 @@
           The manufacturer capacity certifying standard is AHRI 210/240 ahridirectory.org. NEEP.org maintains the most useful list (ashp.neep.org) and is the standard reference for utility rebate programs. It includes useful performance data that once was historically unavailable or obscured in manufacture literature, viz., the COP at various loads and outdoor air temperatures. For example, the Mitsubishi MXZ-3C24NAHZ2 (Cert ID: 201755016) heating COP at 5 deg. F is listed at 1.84 when operating at maximum output.
           Since the heat pump system is expected to heat and cool, typically either the heating and cooling load drives the selection. In Maine, the satisfying the heating load almost always means the cooling load is more than met and may be substantially exceeded. Usually, the load driving the selection falls between equipment capacity sizes; the next size larger will be selected. If the load model is accurate, equipment selection can be as closely matched as possible. Accurate load calculations are implied by Efficiency Maine's recommendation (efficiencymainetraining.org) that equipment selection be based on the rated maximum capacity of the unit. Also implied is that manufacturer ratings are reliable for the life of the unit and that back-up heat is available.</span>
         </p>
-        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-equipment" data-key="2"><strong>…</strong> Read More</button>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-equipment" data-key="4"><strong>…</strong> Read More</button>
       </div>
 
       <div>
@@ -99,13 +150,13 @@
         <p class="article-operation text-sm leading-relaxed text-stone-700">Recent research and personal testing shows that cold-climate rated, multizone heat pump system heating operating performance fails to meet its published ratings, especially in low load buildings, those with a unit heating load of less than or equal to 10 BTUh/SF.
           Regarding the multi-zones, a more accurate description of this equipment is "multi-head, single zone units". The temperature tends to equalize amongst zones in these systems, regardless of individual zone temperature set-point. In these systems, regardless of indoor unit operation - on or off - refrigerant continues to flow through all zones. The rate of flow is unpublished, "a very low bleed rate", as described in <a href="./assets/img/hp-Mitsu-App-Note-20190110.pdf" target="_blank" rel="noreferrer noopener">Mitsubishi Application Note 1036</a>. In heating mode, spaces with low heat demand can overheat. In cooling mode, frost will form on the indoor coil when coil's dew point is lower than the space's. Moreover, <span class="read-more">the multi-zones have a minimum operating demand. If the heating load drops below the minimum turndown, energy is wasted. For all units in heating mode, frequent defrost cycles worsen performance and comfort. Others have documented performance considerably worse than expected (i.e., published) for sample buildings. For example, <a href="./assets/img/hp-air-source-heat-harley.pdf" target="_blank" rel="noreferrer noopener">Bruce Harley Presentation at NESEA 2019</a>. Harley's sample residence indicated low heating COPs (e.g. 1.4) similar to what I've measured <a href="https://2000levelhillroad.com/heatpumpperformance.html" target="_blank" rel="noreferrer noopener">at my home</a> in Palermo, ME.</span>
         </p>
-        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-operation" data-key="3"><strong>…</strong> Read More</button>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-operation" data-key="5"><strong>…</strong> Read More</button>
       </div>
 
       <div>
         <h3 class="text-lg font-serif font-semibold text-stone-700 mb-1">Design Take-aways</h3>
         <p class="article-design-takeaway text-sm leading-relaxed text-stone-700">Energy efficient design implies <span class="read-more">that smaller capacity, preferably single-zone, units be first choices. However, locating outdoor units is difficult to begin with, and locating multiple outdoor units, more so.</span></p>
-        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-design-takeaway" data-key="4"><strong>…</strong> Read More</button>
+        <button class="btn-read-more mt-2 px-3 py-1 bg-stone-200 hover:bg-stone-300 text-stone-700 text-sm rounded transition-colors" data-target="article-design-takeaway" data-key="6"><strong>…</strong> Read More</button>
       </div>
     </article>
 
